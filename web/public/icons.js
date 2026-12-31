@@ -1,0 +1,28 @@
+const art = {
+  activity:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>',
+  feeding:'<g transform="rotate(-30 12 12)"><path d="M9 7V5l2-1V2h2v2l2 1v2M7 7h10v3H7zM8 10l-1 2v8q0 2 2 2h6q2 0 2-2v-8l-1-2M7 14h4m-4 3h3"/></g>',
+  sleep:'<path d="M20.5 15.6A9.1 9.1 0 1 1 8.4 3.5a9.2 9.2 0 0 0 12.1 12.1Z"/><path d="m16 2 1.3 3.7L21 7l-3.7 1.3L16 12l-1.3-3.7L11 7l3.7-1.3Z"/>',
+  diaper:'<path d="M2 6h20v5q0 7-8 9h-4q-8-2-8-9ZM2 11q7 1 8 9m12-9q-7 1-8 9M3 9h4m10 0h4"/>',
+  pump:'<path d="M4 3v10l7-3V6ZM11 8h5q3 0 3 3v2M9 13h10v8H9zM9 16h4m-4 2h3M12 10v3"/>',
+  vaccine:'<path d="m3 21 4-4m-2-2 4 4L19 9l-4-4ZM12 3l9 9M16 7l4-4m-2-2 4 4M9 11l2 2m1-5 2 2"/>',
+  medical:'<rect x="3" y="6" width="18" height="15" rx="3"/><path d="M9 6V3h6v3m-3 4v7m-3.5-3.5h7"/>',
+  back:'<path d="m15 5-7 7 7 7"/>',
+  growth:'<path d="M3 3v18h18M6 15l5-5 4 3 6-8M16 5h5v5"/>',
+  history:'<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>',
+  guide:'<path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/>',
+  settings:'<path d="M9 3l.8-1h4.4l.8 2.5 2 .9 2.5-1.1 2.1 3.5-1.5 2.2.1 3.4 1.5 2.5-2.5 3.7-2.5-.9-2.2 1-.7 2.3H10l-.9-2.4-2.3-1-2.2 1L2.3 16l1.6-2.6v-3L2.4 8l2.3-3.6 2.4 1L9 4.5Z"/><circle cx="12" cy="12" r="3.4"/>',
+  weight:'<rect x="3" y="3" width="18" height="18" rx="5"/><path d="M7 8q5-4 10 0l-2 4H9Zm5 4 1-3"/>',
+  length:'<g transform="rotate(-45 12 12)"><rect x="1.7" y="7.5" width="20.6" height="9" rx="2"/><path d="M6 8v3m4-3v5m4-5v3m4-3v5"/></g>',
+  people:'<circle cx="9" cy="8" r="3.6"/><path d="M2 20v-1a7 5 0 0 1 14 0v1m-1-16a4 4 0 0 1 0 8m3 2q4 1 4 6"/>',
+  head:'<path d="M8 21v-4a8 8 0 1 1 11-8l2 4h-3v4a1 1 0 0 1-1 1h-3v3M4 8h14"/>',
+  down:'<path d="m6 9 6 6 6-6"/>', right:'<path d="m9 6 6 6-6 6"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>', close:'<path d="m6 6 12 12m0-12L6 18"/>',
+  calendar:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4m8-4v4M3 10h18"/>',
+  info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/>',
+  edit:'<path d="m4 16 13-13a3 3 0 0 1 4 4L8 20l-5 1Zm11-11 4 4"/>',
+  lock:'<rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/>',
+  export:'<path d="M12 16V3m-5 5 5-5 5 5M4 13v7h16v-7"/>',
+  import:'<path d="M12 3v13m-5-5 5 5 5-5M4 15v5h16v-5"/>',
+  check:'<path d="m4 12 5 5 11-11"/>', arrow:'<path d="M4 12h16m-6-6 6 6-6 6"/>'
+};
+export const icon = (name, size = 20) => `<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${art[name]}</svg>`;
