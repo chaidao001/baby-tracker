@@ -2,6 +2,8 @@
 
 Cubby is a baby journal you can install on your iPhone from Safari. Log everyday care, follow growth on [WHO percentile charts](https://www.who.int/tools/child-growth-standards/standards), and invite another caregiver to edit the same journal. Each installation starts empty. No Cubby account is required.
 
+The layouts for Cubby’s **Activity** and **Growth** screens were copied from [Nara Baby & Pregnancy Tracker](https://apps.apple.com/us/app/nara-baby-pregnancy-tracker/id1444639029). Cubby is an independent project with no affiliation with Nara.
+
 <p align="center">
   <img src="web/previews/Activity.png" width="30%" alt="Activity showing the latest feed, nap, diaper change and pumping session">
   <img src="web/previews/Growth.png" width="30%" alt="Growth summary with weight, height and head circumference percentiles">
